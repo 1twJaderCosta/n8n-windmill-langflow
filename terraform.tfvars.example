@@ -1,0 +1,23 @@
+# Configurações do projeto
+resource_group_name = "my-resource-group"
+location            = "East US 2"
+project_name        = "my-container-apps-project"
+
+# Azure Container Registry
+acr_name = "myacrregistry"
+
+# Credenciais sensíveis (substitua pelos seus valores)
+postgres_password = "your-strong-postgres-password"
+langflow_superuser_password = "your-langflow-admin-password"
+langflow_secret_key = "your-langflow-secret-key"
+n8n_admin_password = "your-n8n-admin-password"
+windmill_secret = "your-windmill-secret"
+windmill_token_secret = "your-windmill-token-secret"
+
+# Tags
+tags = {
+  Environment = "Production"
+  Project     = "Container Apps Demo"
+  ManagedBy   = "Terraform"
+  Owner       = "DevOps Team"
+}
